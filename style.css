@@ -300,3 +300,16 @@ footer {
         padding: 3.5rem 1.5rem; 
     }
 }
+.project-card-link {
+    text-decoration: none; /* Remove o sublinhado do link */
+    color: inherit;       /* Faz o texto herdar a cor que você já configurou */
+    display: block;       /* Garante que o link ocupe todo o espaço do card */
+    margin-bottom: 20px;  /* Mantém o espaçamento entre os cards se necessário */
+}
+
+/* Um efeito de hover para ficar bem profissional quando o mouse passar por cima */
+.project-card-link:hover .project-card {
+    cursor: pointer;
+    filter: brightness(1.15); /* Dá uma leve clareada no fundo do card */
+    transition: all 0.2s ease-in-out;
+}
